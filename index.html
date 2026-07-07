@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="This is the portfolio of Kaushar jahan, showcasing projects and skills in web development."
+      content="This is the portfolio of kaushar jahan, showcasing projects and skills in web development."
     />
     <meta
       name="keywords"
-      content="Kaushar jahan, portfolio, web development, projects, skills"
+      content="kaushar jahan, portfolio, web development, projects, skills"
     />
     <title>Kaushar Jahan</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@100..900&family=Roboto+Slab:wght@100..900&display=swap"
@@ -27,53 +27,319 @@
   <body>
     <header>
       <div class="header">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
         <div class="header-content">
           <a href="#home"><span class="material-symbols-outlined"> home </span>Home</a>
           <a href="#about"><span class="material-symbols-outlined"> article_person </span>About</a>
+          <a href="#certification"><span class="material-symbols-outlined"> work_history </span>certification</a>
           <a href="#projects"><span class="material-symbols-outlined"> folder </span>Projects</a>
-          <a href="#contact"><span class="material-symbols-outlined"> mail </span>Contact</a>
+          <a href="#skills"><span class="material-symbols-outlined"> bolt </span>Skills</a>
+          <a href="#contact"><span class=" material-symbols-outlined"> mail </span>Contact</a>
         </div>
       </div>
     </header>
     <main class="main-content">
       <section class="profile-container">
         <div class="profile">
-          <img src="./kashu.jpg" alt="Kaushar Jahan" class="profile-image" />
+          <img src="./kashu.jpg" alt="kaushar jahan" class="profile-image" />
           <h1>Kaushar Jahan</h1>
-          <p>Software Engineer | full stack development</p>
+          <p>Software Engineer | Web developer</p>
+          <div class="profile-socials">
+            <a href="mailto:kausharj409@gmail.com" aria-label="Email" title="Email">
+              <span class="material-symbols-outlined">mail</span>
+            </a><a
+              href="https://github.com/Kaushar-Jahan"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              title="GitHub">
+              <span class="material-symbols-outlined">code</span>
+              </a>
+            <a
+              href="https://linkedin.com/in/kaushar jahan"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              title="LinkedIn">
+              <span class="material-symbols-outlined">business_center</span>
+            </a>
+          </div>
         </div>
       </section>
       <section class="content">
-        <div id="Home" class="section">
-          <h2 class="section-title">Software Engineer <span>& Full stack developer</span></h2>
+        <div id="home" class="section">
+          <h2 class="section-title">Software Engineer <span>& Web developer</span></h2>
           <p class="section-description">
             Hi, I'm kaushar jahan, a passionate software engineer and web developer. This
             portfolio showcases my projects, skills, and experience in web development.
           </p>
           <div class="profile-stats">
-            <p><span>3+</span>Working on project </p>
-            <p><span>2+</span> Projects completed</p>
+            <p><span>3+</span> Working on project</p>
+            <p><span>2+</span>Project completed </p>
+            <p><span>3+</span> Certifications</p>
           </div>
-          <div class=""
+          <div class="profile-links">
+            <a class="link-card" href="#experience">
+              <span class="material-symbols-outlined"> work_history </span>
+              <div class="link-text">
+                Certification
+                <span class="material-symbols-outlined"> chevron_forward </span>
+              </div>
+            </a>
+            <a class="link-card" href="#projects">
+              <span class="material-symbols-outlined"> folder_code </span>
+              <div class="link-text">
+                My Projects
+                <span class="material-symbols-outlined"> chevron_forward </span>
+              </div>
+            </a>
+          </div>
         </div>
+
         <div id="about" class="section">
-          <h2>About Me</h2>
-          <p>
-            I have a strong background in software development with expertise in various programming
-            languages and frameworks. I enjoy creating innovative solutions and sharing my knowledge
-            through technical.
+          <h2 class="section-title flex mb-40">About <span>Me</span></h2>
+          <p class="section-description">
+            I am a final-year information technology student and an aspiring full stack web Developer specializing in the 'MERN' stack.
           </p>
-          <div id="projects" class="section">
-            <h2 class="section-title flex">Recent<span>projects</span></h2>
-            <div class="">
-                <img
-                src=""
-                alt="project-screenshot"
-                />
+        </div>
+
+        <div id="experience" class="section">
+          <h2 class="section-title mb-40"Certification</h2>
+
+          <div class="card">
+            <div class="card-content">
+              <h3 class="card-title">AWS academy</h3>
+              <p>Generative AI-Foundations</p>
+              <p><strong>March 06/2026</strong></p>
+              <a
+              href="https://www.credly.com/badges/c48c2d08-1d7d-4f84-9b02-9b8840a5b9f6/public_url"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Digital badge"
+              title="Digital badge">
+              <p>AWS certificate:&#11088;</p>
+            </a>
+             <img src="./AWS academy.jpeg" alt="AWS Academy certificate" class="certificate-image" />
+          </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <h3 class="card-title">Amigo India</h3>
+              <p>Data Structure & Algorithms</p>
+              <p><strong>june 03</strong></p>
+              <p>certificate-NO:2304850130033</p>
+              <a
+              href="https://www.amigoindia.in/certificates/2304850130033"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Amigo India"
+              title="Amigo India" >
+              <p>Amigo India certificate:&#11088;</p>
+            </a>
+             <img src="./AMIGO India.jpeg" alt="Amigo India certificate" class="certificate-image" />
             </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <h3 class="card-title"> EISystems technologies in association with cognizanance IIT roorki</h3>
+              <p>Machine learning workshop</p>
+              <p><strong>February 16/2026</strong></p>
+              <p>certificate-ID:EIS/CGIITR-542</p>
+              <a
+              href="https://www.Robokwik.com/cg26iitr/cg"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Robokwik"
+              title="Robokeik">
+              <p>EIS certificate:&#11088;</p>
+            </a>
+             <img src="./IIT Roorkee.jpeg" alt="IIT Roorkee certificate" class="certificate-image" />
+            </div>
+          </div>
+        </div>
+
+        <div id="projects" class="section">
+          <h2 class="section-title flex mb-40">Recent <span>Projects</span></h2>
+
+          <a class="card card-grid" href="#" target="_blank" rel="noopener noreferrer">
+            <img
+              src="./online examination system.jpg"
+              alt="project sceershot"/>
+            <div class="card-content">
+              <h3 class="card-title">Online examination system</h3>
+              <p>Automated Assessment</p>
+              <p>Remote Proctoring</p>
+              <p>Secure Browsers</p>
+              <span class="material-symbols-outlined card-icon"> arrow_outward </span>
+            </div>
+          </a>
+
+          <a class="card card-grid" href="#" target="_blank" rel="noopener noreferrer">
+            <img
+              src="./portfolio image.jpg"
+              alt=" project screenshot"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Portfolio website</h3>
+              <p>Standing Out</p>
+              <p>Building a personal brand</p>
+              <p>Providing proof of skills</p>
+              <span class="material-symbols-outlined card-icon"> arrow_outward </span>
+            </div>
+          </a>
+
+          <a class="card card-grid" href="#" target="_blank" rel="noopener noreferrer">
+            <img
+              src="./progress tracker.jpg"
+              alt="project screenshot"
+            />
+            <div class="card-content">
+              <h3 class="card-title">My planner and progress tracker</h3>
+              <p>Digital App</p>
+              <p>Work Projects</p>
+              <p>Google sheet template</p>
+              <span class="material-symbols-outlined card-icon"> arrow_outward </span>
+            </div>
+          </a>
+        </div>
+
+        <div id="skills" class="section">
+          <h2 class="section-title mb-40">Skills</h2>
+
+          <div class="card">
+            <div class="card-content">
+              <span class="material-symbols-outlined card-icon">code</span>
+              <h3 class="card-title">Frontend Development</h3>
+              <p>HTML5, CSS3, JavaScript (ES6+), Responsive Design</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <span class="material-symbols-outlined card-icon">web</span>
+              <h3 class="card-title">Frameworks & Libraries</h3>
+              <p> React.js</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <span class="material-symbols-outlined card-icon">terminal</span>
+              <h3 class="card-title">Programming</h3>
+              <p>JavaScript, Python,java,opps</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <span class="material-symbols-outlined card-icon">design_services</span>
+              <h3 class="card-title">Design Tools</h3>
+              <p> Canva, Adobe Photoshop</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <span class="material-symbols-outlined card-icon">database</span>
+              <h3 class="card-title">Backend & Database</h3>
+              <p>Node.js, Express.js, MongoDB, MySQL</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <span class="material-symbols-outlined card-icon">groups</span>
+              <h3 class="card-title">Soft Skills</h3>
+              <p>Communication, Teamwork, Problem Solving, Time Management</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="contact" class="section">
+          <h2 class="section-title flex mb-40">Get In <span>Touch</span></h2>
+          <p class="section-description mb-40">
+            Have a project in mind, a training opportunity, or just want to say hi? My inbox is
+            open.
+          </p>
+
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              Send Message
+              <span class="material-symbols-outlined">send</span>
+            </button>
+          </form>
+
+          <div class="contact-details">
+            <a href="mailto:kausharj409@gmail.com" class="contact-detail">
+              <span class="material-symbols-outlined">mail</span>
+              kausharj409@gmail.com
+            </a>
+            <a href="tel:+916386775324" class="contact-detail">
+              <span class="material-symbols-outlined">call</span>
+              +91 6306213951
+            </a>
+            <p class="contact-detail">
+              <span class="material-symbols-outlined">location_on</span>
+              Lucknow, Uttar Pradesh, India
+            </p>
           </div>
         </div>
       </section>
     </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Kaushar jahan. All rights reserved.</p>
+      <div class="footer-socials">
+        <a
+          href="https://github.com/kaushar-jahan"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <span class="material-symbols-outlined">code</span>
+        </a>
+        <a
+          href="https://linkedin.com/in/kaushar jahan"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <span class="material-symbols-outlined">business_center</span>
+        </a>
+        <a href="mailto:kausharj409@gmail.com" aria-label="Email">
+          <span class="material-symbols-outlined">mail</span>
+        </a>
+      </div>
+    </footer>
   </body>
 </html>
